@@ -1,0 +1,7 @@
+{
+ "jei.key.combo.shift": "SHIFT + %s",
+ "jei.key.combo.control": "CTRL + %s",
+ "jei.key.combo.command": "CMD + %s",
+ "jei.key.combo.alt": "ALT + %s",
+ "jei.key.shift": "SHIFT"
+}

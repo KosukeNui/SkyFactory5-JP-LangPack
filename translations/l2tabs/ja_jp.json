@@ -1,0 +1,12 @@
+{
+ "menu.tabs.attribute": "能力値",
+ "menu.tabs.attribute.add": "加算: %s",
+ "menu.tabs.attribute.base": "基本値: %s",
+ "menu.tabs.attribute.detail": "Shiftを押すと詳細を表示",
+ "menu.tabs.attribute.format": "(%s%s)x(1%s)x%s=%s",
+ "menu.tabs.attribute.intrinsic": "固有の値: %s",
+ "menu.tabs.attribute.mult_all": "全体に乗算: %s",
+ "menu.tabs.attribute.mult_base": "基本値に乗算: %s",
+ "menu.tabs.curios": "Curios",
+ "menu.tabs.inventory": "インベントリ"
+}

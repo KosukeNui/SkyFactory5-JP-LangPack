@@ -1,0 +1,6 @@
+{
+ "entity.ghastcow.ghast_cow": "ガストウシ",
+ "text.autoconfig.ghastcow.title": "全般",
+ "text.autoconfig.ghastcow.option.general": "全般",
+ "text.autoconfig.ghastcow.option.general.requireNamed": "名前が必要"
+}

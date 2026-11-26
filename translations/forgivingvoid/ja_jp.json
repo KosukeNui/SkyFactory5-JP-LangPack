@@ -1,0 +1,23 @@
+{
+ "config.forgivingvoid.title": "Forgiving Void",
+ "config.forgivingvoid.triggerAtDistanceBelow": "発動する深さ",
+ "config.forgivingvoid.triggerAtDistanceBelow.tooltip": "最低のY座標からどれだけ下で、Forgiving Voidがプレイヤーを許して空へ送り返すか。",
+ "config.forgivingvoid.damageOnFall": "着地のダメージ",
+ "config.forgivingvoid.damageOnFall.tooltip": "着地したときにプレイヤーが受けるダメージ。",
+ "config.forgivingvoid.fallingHeight": "落ちてくる高さ",
+ "config.forgivingvoid.fallingHeight.tooltip": "奈落を落ちたあと、プレイヤーが落ちてくる高さ。",
+ "config.forgivingvoid.preventDeath": "死を防ぐ",
+ "config.forgivingvoid.preventDeath.tooltip": "奈落に落ちても死なないようにする（ハート0.5個は残るようにダメージを抑える）",
+ "config.forgivingvoid.triggerInOverworld": "オーバーワールドで発動",
+ "config.forgivingvoid.triggerInOverworld.tooltip": "falseにすると、オーバーワールドの奈落（ディメンション0）では発動しなくなる。",
+ "config.forgivingvoid.triggerInNether": "ネザーで発動",
+ "config.forgivingvoid.triggerInNether.tooltip": "falseにすると、ネザーの奈落（ディメンション-1）では発動しなくなる。",
+ "config.forgivingvoid.triggerInEnd": "エンドで発動",
+ "config.forgivingvoid.triggerInEnd.tooltip": "falseにすると、エンドの奈落（ディメンション1）では発動しなくなる。",
+ "config.forgivingvoid.disableVanillaAntiCheatWhileFalling": "落下中はバニラの不正対策を無効にする",
+ "config.forgivingvoid.disableVanillaAntiCheatWhileFalling.tooltip": "奈落を落ちているあいだにプレイヤーが引き戻される場合はtrueにする。公開サーバーでは、ちゃんとした不正対策を入れている場合だけにすること。",
+ "config.forgivingvoid.dimensionAllowList": "許可するディメンションの一覧",
+ "config.forgivingvoid.dimensionAllowList.tooltip": "Forgiving Voidを許可するディメンションのIDの一覧。triggerInOverworldなどの設定が優先される。",
+ "config.forgivingvoid.dimensionDenyList": "禁止するディメンションの一覧",
+ "config.forgivingvoid.dimensionDenyList.tooltip": "Forgiving Voidを追加で禁止するディメンションのIDの一覧。triggerInOverworldなどの設定が優先される。dimensionAllowListを設定していると無視される。"
+}

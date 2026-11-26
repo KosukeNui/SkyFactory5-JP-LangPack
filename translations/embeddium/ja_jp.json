@@ -1,0 +1,9 @@
+{
+ "embeddium.conflicting_mod": "Embeddiumは、レンダリングの問題/クラッシュを引き起こすことが知られているMODの存在を検出しました。これらをアンインストールすることをお勧めします。以下のリストを参照してください。",
+ "embeddium.conflicting_mod_list": "[{2}]",
+ "embeddium.search_bar_empty": "設定を検索……",
+ "embeddium.options.added_by_mod_string": "追加したMOD: %s",
+ "embeddium.options.fullscreen.resolution.tooltip": "フルスクリーンのときのゲームの解像度を決めます。",
+ "embeddium.options.use_quad_normals_for_lighting.name": "正確な面の陰影を使う",
+ "embeddium.options.use_quad_normals_for_lighting.tooltip": "有効にすると、Embeddiumはバニラ以外のブロックの面に、軸にそろえた向きではなく、実際に向いている方向にもとづいて陰影を付けます。Forgeの試験的なライティングの処理を無効にしているとき（性能のためにはそれがおすすめです）、ライティングの質が上がることがあります。\n\n試験的なライティングの処理が有効なときは効果がありません。"
+}

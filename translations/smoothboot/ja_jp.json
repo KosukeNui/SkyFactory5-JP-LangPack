@@ -1,0 +1,16 @@
+{
+ "text.autoconfig.smoothboot.title": "Smooth Boot",
+ "text.autoconfig.smoothboot.option.threadCount": "スレッド数",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap": "起動処理のワーカースレッド数",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[0]": "注意: 増やすと性能が下がることが分かっています。",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[1]": "1のままがおすすめです。",
+ "text.autoconfig.smoothboot.option.threadCount.main": "メインのワーカースレッド数",
+ "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[0]": "この値は読み込み時間に大きく影響します。",
+ "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[1]": "ゲーム中の性能にも影響することがあります。",
+ "text.autoconfig.smoothboot.option.threadPriority": "スレッドの優先度",
+ "text.autoconfig.smoothboot.option.threadPriority.game": "ゲームのスレッドの優先度",
+ "text.autoconfig.smoothboot.option.threadPriority.bootstrap": "起動処理のワーカーの優先度",
+ "text.autoconfig.smoothboot.option.threadPriority.main": "メインのワーカーの優先度",
+ "text.autoconfig.smoothboot.option.threadPriority.io": "入出力のワーカーの優先度",
+ "text.autoconfig.smoothboot.option.threadPriority.integratedServer": "内部サーバーのスレッドの優先度"
+}

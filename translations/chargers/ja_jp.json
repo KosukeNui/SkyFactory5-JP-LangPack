@@ -1,0 +1,23 @@
+{
+ "block.chargers.charger_creative": "クリエイティブ充電器",
+ "block.chargers.charger_t1": "充電器 ティアI",
+ "block.chargers.charger_t2": "充電器 ティアII",
+ "block.chargers.charger_t3": "充電器 ティアIII",
+ "block.chargers.charger_t4": "充電器 ティアIV",
+ "block.chargers.wireless_charger": "無線充電器",
+ "block.chargers.wireless_charger.desc": "レッドストーン信号で止められる",
+ "chargers.chat.disabled": "無効",
+ "chargers.chat.enabled": "有効",
+ "chargers.chat.stored.infinite.info": "電力: ∞ FE",
+ "chargers.chat.stored.info": "電力: %s/%s FE",
+ "chargers.chat.wireless_charger.info": "状態: %s、電力: %s/%s FE",
+ "chargers.gui.details.in": "入力: %s FE/t",
+ "chargers.gui.details.out": "出力: %s FE/t",
+ "chargers.gui.energy": "%s/%s FE",
+ "chargers.gui.energy.infinite": "∞ FE",
+ "chargers.gui.io": "入出力: %s FE/t",
+ "chargers.gui.io.more": "Shiftを押すと入出力の詳細を表示",
+ "chargers.gui.max_in": "最大入力: %s FE/t",
+ "chargers.gui.max_out": "最大出力: %s FE/t",
+ "itemGroup.chargers.chargers": "充電器"
+}

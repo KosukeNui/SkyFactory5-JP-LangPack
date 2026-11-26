@@ -1,0 +1,10 @@
+{
+ "block.craftingstation.crafting_station": "クラフティングステーション",
+ "block.craftingstation.crafting_station_slab": "クラフティングステーションのハーフブロック",
+ "title.crafting_station": "クラフティングステーション",
+ "text.crafting_station.error": "不正なレシピ%sが見つかりました。詳しくはログを見てください",
+ "text.crafting_station.clear": "クラフトのマス目を空にする",
+ "text.crafting_station.connected_resources.true": "隣のインベントリを使う: オン",
+ "text.crafting_station.connected_resources.false": "隣のインベントリを使う: オフ",
+ "text.crafting_station.jei_nopull_output": "このコンテナーには固定されたスロットがあります！\nJEIは、出力専用のスロット（かまどの完成品のスロットなど）から材料を取り出せなくなりました。\n\nそれらのアイテムを普通の保管スロットに移してから使ってください！"
+}

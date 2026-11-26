@@ -1,0 +1,16 @@
+{
+ "config.betterthanbunnies.cat.general.name": "全般の設定",
+ "config.betterthanbunnies.cat.general.desc": "ほかの分類に当てはまらない全般の設定。",
+ "config.betterthanbunnies.cat.outfit.name": "衣装の設定",
+ "config.betterthanbunnies.cat.outfit.desc": "衣装を着たウサギについての設定。",
+ "config.betterthanbunnies.prop.fancyChance.name": "おしゃれなウサギの確率",
+ "config.betterthanbunnies.prop.fancyChance.desc": "ウサギが衣装の一部を身につける確率（パーセント、0〜100）",
+ "config.betterthanbunnies.prop.hatChance.name": "帽子の確率",
+ "config.betterthanbunnies.prop.hatChance.desc": "ウサギが衣装で帽子をかぶる確率（パーセント、0〜100）",
+ "config.betterthanbunnies.prop.monocleChance.name": "片眼鏡の確率",
+ "config.betterthanbunnies.prop.monocleChance.desc": "ウサギが衣装で片眼鏡をかける確率（パーセント、0〜100）",
+ "config.betterthanbunnies.prop.pipeChance.name": "パイプの確率",
+ "config.betterthanbunnies.prop.pipeChance.desc": "ウサギが衣装でパイプをくわえる確率（パーセント、0〜100）",
+ "config.betterthanbunnies.prop.suitChance.name": "スーツの確率",
+ "config.betterthanbunnies.prop.suitChance.desc": "ウサギが衣装でスーツを着る確率（パーセント、0〜100）"
+}

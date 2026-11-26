@@ -1,0 +1,16 @@
+{
+ "block.create_jetpack.jetpack": "ジェットパック",
+ "block.create_jetpack.netherite_jetpack": "ネザライトのジェットパック",
+ "item.create_jetpack.jetpack_placeable": "置けるジェットパック",
+ "item.create_jetpack.netherite_jetpack": "ネザライトのジェットパック",
+ "item.create_jetpack.netherite_jetpack.tooltip.action1": "上へ飛ぶ",
+ "item.create_jetpack.netherite_jetpack.tooltip.action2": "下へ飛ぶ",
+ "item.create_jetpack.netherite_jetpack.tooltip.action3": "エンジンのオン・オフ",
+ "item.create_jetpack.netherite_jetpack.tooltip.action4": "ホバーモードのオン・オフ",
+ "item.create_jetpack.netherite_jetpack.tooltip.control1": "[ジャンプ]を押す",
+ "item.create_jetpack.netherite_jetpack.tooltip.control2": "[スニーク]を押す",
+ "item.create_jetpack.netherite_jetpack.tooltip.control3": "[G]を押す",
+ "item.create_jetpack.netherite_jetpack.tooltip.control4": "[H]を押す",
+ "item.create_jetpack.netherite_jetpack.tooltip.summary": "圧縮空気で浮き上がれる",
+ "item.create_jetpack.netherite_jetpack_placeable": "置けるネザライトのジェットパック"
+}

@@ -1,0 +1,12 @@
+{
+ "text.cloth-config.error_cannot_save": "エラー！",
+ "text.cloth-config.boolean.value.true": "§aはい",
+ "text.cloth-config.dropdown.value.unknown": "§c候補がありません",
+ "text.cloth-config.disabled_tooltip": "無効（条件を満たしていません）",
+ "modifier.cloth-config.alt": "Alt + %s",
+ "modifier.cloth-config.ctrl": "Ctrl + %s",
+ "modifier.cloth-config.shift": "Shift + %s",
+ "text.cloth-config.testing.1": "MOD開発者として %1$sを使用したいですか？%2$sにアクセスして始めましょう。また、%3$sもできます。",
+ "text.cloth-config.testing.2": "Cloth ConfigのWiki",
+ "text.cloth-config.testing.3": "特に意味はありませんが、ここをクリックするとMinecraftのオプションファイルを開けます"
+}

@@ -1,0 +1,17 @@
+{
+ "commands.gamestage.add.sender": "%2$sのステージ%1$sが解放されました！",
+ "commands.gamestage.add.target": "ステージ%sが解放されました！",
+ "commands.gamestage.remove.sender": "%2$sからステージ%1$sが削除されました！",
+ "commands.gamestage.remove.target": "ステージ%sへのアクセスを失いました！",
+ "commands.gamestage.check.failure": "%sはステージ%sを持っていません",
+ "commands.gamestage.check.success": "%sはステージ%sを持っています",
+ "commands.gamestage.info.empty": "%sは解放されたステージがありません。",
+ "commands.gamestage.info.stages": "%sは以下のステージを持っています。%s",
+ "commands.gamestage.clear.sender": "%2$sから%1$dのステージをクリアしました",
+ "commands.gamestage.clear.target": "%dのステージを失いました！",
+ "commands.gamestage.playeronly": "申し訳ありませんが、プレイヤーのみ使用可能です！",
+ "commands.gamestage.reloadfakes.info": "フェイクプレイヤーのステージをリロードしました。",
+ "commands.gamestage.reloadknown.info": "%d件の既知ステージを読み込みました。",
+ "commands.gamestage.all.target": "すべての既知ステージを解放しました！",
+ "commands.gamestage.all.sender": "%sがすべての既知ステージを解放しました！"
+}

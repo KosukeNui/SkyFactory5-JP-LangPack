@@ -1,0 +1,17 @@
+{
+ "block.forbiddensmoothies.blender": "ブレンダー",
+ "block.forbiddensmoothies.printer": "印刷機",
+ "item.forbiddensmoothies.ugly_steel_plating": "不格好な鋼鉄の外装",
+ "container.forbiddensmoothies.blender": "ブレンダー",
+ "container.forbiddensmoothies.printer": "印刷機",
+ "itemGroup.forbiddensmoothies.forbiddensmoothies": "Forbidden Smoothies",
+ "gui.forbiddensmoothies.lockButton": "入力のロックを切り替え",
+ "tooltip.forbiddensmoothies.lockInputs": "入力スロットをロック",
+ "tooltip.forbiddensmoothies.unlockInputs": "入力スロットのロックを解除",
+ "tooltip.forbiddensmoothies.energyStored": "%d FE",
+ "tooltip.forbiddensmoothies.energyConsumed": "%d FE/tを消費中",
+ "tooltip.forbiddensmoothies.ugly_steel_plating": "ブレンダーか印刷機に使うと、不格好になる。",
+ "jei.forbiddensmoothies.printer": "印刷機",
+ "jei.forbiddensmoothies.blender": "ブレンダー",
+ "config.forbiddensmoothies": "Forbidden Smoothies"
+}

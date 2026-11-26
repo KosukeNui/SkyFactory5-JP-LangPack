@@ -1,0 +1,1231 @@
+# 共通用語集（SkyFactory 5 v5.0.8）
+# approved: 公式訳・既存訳・バニラ（キー参照で取り出したもの。source に出典キー）
+# 訳語案（公式訳なし）: 2026-11-25 にユーザーが確認。直した語（染料の色水・石の時代・エナジェティックな羊）は反映済み
+# translate: false: 英語のまま残すもの（理由を context に書く）
+
+- en: "White"
+  ja: "白色"
+  translate: true
+  context: "色名はすべてバニラの color.minecraft.* に合わせる（「色」まで含める）。「<色> X」は「<色>のX」の型"
+  source: "バニラ minecraft:color.minecraft.white (en: White)"
+  status: approved
+
+- en: "Orange"
+  ja: "橙色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.orange (en: Orange)"
+  status: approved
+
+- en: "Magenta"
+  ja: "赤紫色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.magenta (en: Magenta)"
+  status: approved
+
+- en: "Light Blue"
+  ja: "空色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.light_blue (en: Light Blue)"
+  status: approved
+
+- en: "Yellow"
+  ja: "黄色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.yellow (en: Yellow)"
+  status: approved
+
+- en: "Lime"
+  ja: "黄緑色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.lime (en: Lime)"
+  status: approved
+
+- en: "Pink"
+  ja: "桃色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.pink (en: Pink)"
+  status: approved
+
+- en: "Gray"
+  ja: "灰色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.gray (en: Gray)"
+  status: approved
+
+- en: "Light Gray"
+  ja: "薄灰色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.light_gray (en: Light Gray)"
+  status: approved
+
+- en: "Cyan"
+  ja: "青緑色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.cyan (en: Cyan)"
+  status: approved
+
+- en: "Purple"
+  ja: "紫色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.purple (en: Purple)"
+  status: approved
+
+- en: "Blue"
+  ja: "青色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.blue (en: Blue)"
+  status: approved
+
+- en: "Brown"
+  ja: "茶色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.brown (en: Brown)"
+  status: approved
+
+- en: "Green"
+  ja: "緑色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.green (en: Green)"
+  status: approved
+
+- en: "Red"
+  ja: "赤色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.red (en: Red)"
+  status: approved
+
+- en: "Black"
+  ja: "黒色"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:color.minecraft.black (en: Black)"
+  status: approved
+
+- en: "Black Dye"
+  ja: "黒色の染料"
+  translate: true
+  context: "Dye＝染料。「<色> Dye」は「<色>の染料」"
+  source: "バニラ minecraft:item.minecraft.black_dye (en: Black Dye)"
+  status: approved
+
+- en: "Crafting Table"
+  ja: "作業台"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.crafting_table (en: Crafting Table)"
+  status: approved
+
+- en: "Barrel"
+  ja: "樽"
+  translate: true
+  context: "バニラの樽。Ex Nihilo の Barrel は下の別項目"
+  source: "バニラ minecraft:block.minecraft.barrel (en: Barrel)"
+  status: approved
+
+- en: "Campfire"
+  ja: "焚き火"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.campfire (en: Campfire)"
+  status: approved
+
+- en: "Monster Spawner"
+  ja: "モンスタースポナー"
+  translate: true
+  context: "課題の本の Mob Spawner／Spawner もこれ"
+  source: "バニラ minecraft:block.minecraft.spawner (en: Monster Spawner)"
+  status: approved
+
+- en: "Pointed Dripstone"
+  ja: "鍾乳石"
+  translate: true
+  context: "課題の本の Dripstone"
+  source: "バニラ minecraft:block.minecraft.pointed_dripstone (en: Pointed Dripstone)"
+  status: approved
+
+- en: "Advancements"
+  ja: "進捗"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:gui.advancements (en: Advancements)"
+  status: approved
+
+- en: "Villager"
+  ja: "村人"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:entity.minecraft.villager (en: Villager)"
+  status: approved
+
+- en: "Lava"
+  ja: "溶岩"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.lava (en: Lava)"
+  status: approved
+
+- en: "Obsidian"
+  ja: "黒曜石"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.obsidian (en: Obsidian)"
+  status: approved
+
+- en: "Dirt"
+  ja: "土"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.dirt (en: Dirt)"
+  status: approved
+
+- en: "Sand"
+  ja: "砂"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.sand (en: Sand)"
+  status: approved
+
+- en: "Clay"
+  ja: "粘土"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:block.minecraft.clay (en: Clay)"
+  status: approved
+
+- en: "Warden"
+  ja: "ウォーデン"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:entity.minecraft.warden (en: Warden)"
+  status: approved
+
+- en: "Ender Dragon"
+  ja: "エンダードラゴン"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:entity.minecraft.ender_dragon (en: Ender Dragon)"
+  status: approved
+
+- en: "Wither"
+  ja: "ウィザー"
+  translate: true
+  context: ""
+  source: "バニラ minecraft:entity.minecraft.wither (en: Wither)"
+  status: approved
+
+- en: "Hammer"
+  ja: "ハンマー"
+  translate: true
+  context: "Hammer＝ハンマー。Ex Nihilo の Wooden Hammer は「木のハンマー」の型（下の pending）"
+  source: "公式訳 handcrafted:item.handcrafted.hammer (en: Hammer)"
+  status: approved
+
+- en: "Millstone"
+  ja: "石臼"
+  translate: true
+  context: ""
+  source: "公式訳 create:block.create.millstone (en: Millstone)"
+  status: approved
+
+- en: "Sickle"
+  ja: "鎌"
+  translate: true
+  context: "Silent Gear の鎌"
+  source: "公式訳 silentgear:item.silentgear.sickle (en: Sickle)"
+  status: approved
+
+- en: "Template Board"
+  ja: "型板用の板"
+  translate: true
+  context: ""
+  source: "既存訳（キーと英語が一致） silentgear:item.silentgear.template_board (en: Template Board)"
+  status: approved
+
+- en: "Ash"
+  ja: "灰"
+  translate: true
+  context: ""
+  source: "公式訳 supplementaries:item.supplementaries.ash (en: Ash)"
+  status: approved
+
+- en: "Printer"
+  ja: "印刷機"
+  translate: true
+  context: "課題の本の Printer が同じものかは Phase 3 で確認（自動化の時代）"
+  source: "公式訳 create_enchantment_industry:block.create_enchantment_industry.printer (en: Printer)"
+  status: approved
+
+- en: "Pulverizer"
+  ja: "粉砕機"
+  translate: true
+  context: ""
+  source: "公式訳 thermal:block.thermal.machine_pulverizer (en: Pulverizer)"
+  status: approved
+
+- en: "Mega Torch"
+  ja: "巨大松明"
+  translate: true
+  context: ""
+  source: "公式訳 torchmaster:block.torchmaster.megatorch (en: Mega Torch)"
+  status: approved
+
+- en: "Gate Pearl"
+  ja: "ゲートパール"
+  translate: true
+  context: "Gateway Pearl もこの型（「ノーマルゲートパール」等は Phase 3 で lang を見て決める）"
+  source: "既存訳（キーと英語が一致） gateways:item.gateways.gate_pearl (en: Gate Pearl)"
+  status: approved
+
+- en: "Belt Pouch"
+  ja: "ベルトポーチ"
+  translate: true
+  context: ""
+  source: "公式訳 toolbelt:item.toolbelt.pouch (en: Belt Pouch)"
+  status: approved
+
+- en: "Mixer"
+  ja: "工業用撹拌機"
+  translate: true
+  context: "CraftTweaker のメッセージの Mixer（IE の撹拌機）"
+  source: "公式訳 immersiveengineering:block.immersiveengineering.mixer (en: Mixer)"
+  status: approved
+
+- en: "Palette"
+  ja: "パレット"
+  translate: true
+  context: "チャットの「<色> has been added to your pallette」の pallette（原文の綴りは pallette）"
+  source: "公式訳 xercapaint:item.xercapaint.item_palette (en: Palette)"
+  status: approved
+
+- en: "Inferium Seeds"
+  ja: "インフェリウムの種"
+  translate: true
+  context: ""
+  source: "公式訳 mysticalagriculture:book.mysticalagriculture.entry.inferium_seeds (en: Inferium Seeds)"
+  status: approved
+
+- en: "Wayback Stone"
+  ja: "帰還の石"
+  translate: true
+  context: ""
+  source: "公式訳 waybackstone:item.waybackstone.way_back_stone (en: Wayback Stone)"
+  status: approved
+
+- en: "Source Gem"
+  ja: "ソースジェム"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:item.ars_nouveau.source_gem (en: Source Gem)"
+  status: approved
+
+- en: "Source"
+  ja: "ソース"
+  translate: true
+  context: "Ars Nouveau の魔力「ソース」"
+  source: "公式訳 ars_nouveau:ars_nouveau.category.source (en: Source)"
+  status: approved
+
+- en: "Scribe's Table"
+  ja: "スクライブテーブル"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:block.ars_nouveau.scribes_table (en: Scribe's Table)"
+  status: approved
+
+- en: "Enchanting Apparatus"
+  ja: "エンチャント装置"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:block.ars_nouveau.enchanting_apparatus (en: Enchanting Apparatus)"
+  status: approved
+
+- en: "Ritual Brazier"
+  ja: "儀式用火鉢"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:block.ars_nouveau.ritual_brazier (en: Ritual Brazier)"
+  status: approved
+
+- en: "Starbuncle"
+  ja: "スターバンクル"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:entity.ars_nouveau.starbuncle (en: Starbuncle)"
+  status: approved
+
+- en: "Wixie"
+  ja: "ウィクシー"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:entity.ars_nouveau.wixie (en: Wixie)"
+  status: approved
+
+- en: "Drygmy"
+  ja: "ドライグミー"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:entity.ars_nouveau.drygmy (en: Drygmy)"
+  status: approved
+
+- en: "Weald Walker"
+  ja: "ウィールド・ウォーカー"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:ars_nouveau.weald_walker (en: Weald Walker)"
+  status: approved
+
+- en: "Wilden Chimera"
+  ja: "ウィルデン キメラ"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:entity.ars_nouveau.wilden_boss (en: Wilden Chimera)"
+  status: approved
+
+- en: "Containment Jar"
+  ja: "封じ込めの瓶"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:block.ars_nouveau.mob_jar (en: Containment Jar)"
+  status: approved
+
+- en: "Scryer's Oculus"
+  ja: "遠視のオクルス"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:block.ars_nouveau.scryers_oculus (en: Scryer's Oculus)"
+  status: approved
+
+- en: "Warp Scroll"
+  ja: "転移の巻物"
+  translate: true
+  context: ""
+  source: "公式訳 ars_nouveau:item.ars_nouveau.warp_scroll (en: Warp Scroll)"
+  status: approved
+
+- en: "Basic Spell Turret"
+  ja: "基本スペルタレット"
+  translate: true
+  context: "Spell Turret＝スペルタレット"
+  source: "公式訳 ars_nouveau:block.ars_nouveau.basic_spell_turret (en: Basic Spell Turret)"
+  status: approved
+
+- en: "Vitalic Sourcelink"
+  ja: "生命のソースリンク"
+  translate: true
+  context: "Sourcelink＝ソースリンク"
+  source: "公式訳 ars_nouveau:block.ars_nouveau.vitalic_sourcelink (en: Vitalic Sourcelink)"
+  status: approved
+
+- en: "Demon's Dream Fruit"
+  ja: "悪魔の夢の実"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:item.occultism.datura (en: Demon's Dream Fruit)"
+  status: approved
+
+- en: "Spiritfire"
+  ja: "霊の炎"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:block.occultism.spirit_fire (en: Spiritfire)"
+  status: approved
+
+- en: "White Chalk"
+  ja: "白のChalk"
+  translate: true
+  context: "公式訳が「白のChalk」と英字まじり。公式訳に合わせる"
+  source: "公式訳 occultism:item.occultism.chalk_white (en: White Chalk)"
+  status: approved
+
+- en: "Dimensional Matrix"
+  ja: "ディメンションマトリクス"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:book.occultism.dictionary_of_spirits.crafting_rituals.craft_dimensional_matrix.name (en: Dimensional Matrix)"
+  status: approved
+
+- en: "Dimensional Mineshaft"
+  ja: "ディメンション間の鉱坑"
+  translate: true
+  context: "ブロック名に合わせる（本の中では「ディメンション鉱坑」）"
+  source: "公式訳 occultism:block.occultism.dimensional_mineshaft (en: Dimensional Mineshaft)"
+  status: approved
+
+- en: "Afrit"
+  ja: "アフリート"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:entity.occultism.afrit (en: Afrit)"
+  status: approved
+
+- en: "Familiar Ring"
+  ja: "使い魔のリング"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:item.occultism.familiar_ring (en: Familiar Ring)"
+  status: approved
+
+- en: "Possessed Endermite"
+  ja: "憑依されたエンダーマイト"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:entity.occultism.possessed_endermite (en: Possessed Endermite)"
+  status: approved
+
+- en: "Third Eye"
+  ja: "第三の眼"
+  translate: true
+  context: "効果名"
+  source: "公式訳 occultism:effect.occultism.third_eye (en: Third Eye)"
+  status: approved
+
+- en: "Ritual: Summon The Wild Hunt"
+  ja: "儀式：ワイルドハントを召喚する"
+  translate: true
+  context: "Wild Hunt＝ワイルドハント"
+  source: "公式訳 occultism:item.occultism.ritual_dummy.summon_wild_hunt (en: Ritual: Summon The Wild Hunt)"
+  status: approved
+
+- en: "Petal Apothecary"
+  ja: "花びらの調合所"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.apothecary_default (en: Petal Apothecary)"
+  status: approved
+
+- en: "Pure Daisy"
+  ja: "ピュアデイジー"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.pure_daisy (en: Pure Daisy)"
+  status: approved
+
+- en: "Livingwood"
+  ja: "リビングウッド"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.livingwood (en: Livingwood)"
+  status: approved
+
+- en: "Livingrock"
+  ja: "リビングロック"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.livingrock (en: Livingrock)"
+  status: approved
+
+- en: "Mana Pool"
+  ja: "マナプール"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.mana_pool (en: Mana Pool)"
+  status: approved
+
+- en: "Mana Spreader"
+  ja: "マナスプレッダー"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.mana_spreader (en: Mana Spreader)"
+  status: approved
+
+- en: "Wand of the Forest"
+  ja: "森の杖"
+  translate: true
+  context: ""
+  source: "公式訳 botania:item.botania.twig_wand (en: Wand of the Forest)"
+  status: approved
+
+- en: "Jaded Amaranthus"
+  ja: "ジェイディッド・アマランサス"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.jaded_amaranthus (en: Jaded Amaranthus)"
+  status: approved
+
+- en: "Terrasteel"
+  ja: "テラスチール"
+  translate: true
+  context: ""
+  source: "公式訳 botania:botania.entry.terrasteel (en: Terrasteel)"
+  status: approved
+
+- en: "Tiny Potato"
+  ja: "小さなポテト"
+  translate: true
+  context: ""
+  source: "公式訳 botania:block.botania.tiny_potato (en: Tiny Potato)"
+  status: approved
+
+- en: "Gaia Guardian's Head"
+  ja: "ガイアの守護者の頭"
+  translate: true
+  context: "Gaia Guardian＝ガイアの守護者（「〜の頭」を除いた部分）"
+  source: "公式訳 botania:item.botania.gaiahead (en: Gaia Guardian's Head)"
+  status: approved
+
+- en: "Netherite Backpack"
+  ja: "ネザライトのリュック"
+  translate: true
+  context: "Backpack＝リュック"
+  source: "公式訳 sophisticatedbackpacks:item.sophisticatedbackpacks.netherite_backpack (en: Netherite Backpack)"
+  status: approved
+
+- en: "Inception Upgrade"
+  ja: "入れ子機能"
+  translate: true
+  context: ""
+  source: "公式訳 sophisticatedbackpacks:item.sophisticatedbackpacks.inception_upgrade (en: Inception Upgrade)"
+  status: approved
+
+- en: "Everlasting Upgrade"
+  ja: "防護機能"
+  translate: true
+  context: ""
+  source: "公式訳 sophisticatedbackpacks:item.sophisticatedbackpacks.everlasting_upgrade (en: Everlasting Upgrade)"
+  status: approved
+
+- en: "Quantum Link Chamber"
+  ja: "クァンタムリンクチェンバー"
+  translate: true
+  context: ""
+  source: "公式訳 ae2:gui.ae2.QuantumLinkChamber (en: Quantum Link Chamber)"
+  status: approved
+
+- en: "Draconic Chestpiece"
+  ja: "ドラコニックチェストピース"
+  translate: true
+  context: ""
+  source: "公式訳 draconicevolution:item.draconicevolution.draconic_chestpiece (en: Draconic Chestpiece)"
+  status: approved
+
+- en: "Draconic Staff of Power"
+  ja: "ドラコニックの力の杖"
+  translate: true
+  context: ""
+  source: "公式訳 draconicevolution:item.draconicevolution.draconic_staff (en: Draconic Staff of Power)"
+  status: approved
+
+- en: "Chaos Guardian"
+  ja: "カオスガーディアン"
+  translate: true
+  context: "課題の本の Chaos Dragon もこれ"
+  source: "公式訳 draconicevolution:entity.draconicevolution.draconic_guardian (en: Chaos Guardian)"
+  status: approved
+
+- en: "Energy Core"
+  ja: "エネルギーコア"
+  translate: true
+  context: ""
+  source: "公式訳 draconicevolution:block.draconicevolution.energy_core (en: Energy Core)"
+  status: approved
+
+- en: "Loot Fabricator"
+  ja: "戦利品作成機"
+  translate: true
+  context: ""
+  source: "既存訳（キーと英語が一致） hostilenetworks:block.hostilenetworks.loot_fabricator (en: Loot Fabricator)"
+  status: approved
+
+- en: "Wild Hunt Skeleton"
+  ja: "ワイルドハントスケルトン"
+  translate: true
+  context: ""
+  source: "公式訳 occultism:entity.occultism.wild_hunt_skeleton (en: Wild Hunt Skeleton)"
+  status: approved
+
+- en: "Color"
+  ja: "色"
+  translate: true
+  context: "「Discover the color Black」＝「黒色を発見する」。色名に「色」が含まれるので「黒色の色」とはしない"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Colorless"
+  ja: "無色"
+  translate: true
+  context: "Colorless Crafting Table＝無色の作業台、Colorless Dye＝無色の染料、Colorless Biome＝無色のバイオーム"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Discover"
+  ja: "発見する"
+  translate: true
+  context: "進捗の説明「Discover the color X」＝「X を発見する」（X は色名）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "<Color> Color Stage"
+  ja: "<色>のステージ"
+  translate: true
+  context: "進捗の直書きタイトル16件。例: 黒色のステージ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "The Color <Color>"
+  ja: "<色>"
+  translate: true
+  context: "進捗のタイトル（skyfactory_5.advancement.title.*.stage）。例: The Color Black＝黒色。案2:「色：黒色」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "All Colors!"
+  ja: "すべての色！"
+  translate: true
+  context: "進捗のタイトル。「Discover all of the 16 colors!」＝「16色すべてを発見する！」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "<Color> has been added to your pallette"
+  ja: "<色>がパレットに加わりました"
+  translate: true
+  context: "チャットのメッセージ（CraftTweaker）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Color Crafting Table"
+  ja: "色の作業台"
+  translate: true
+  context: "課題の本の「any Color Crafting Table」。個別は colouredstuff の「<色>の作業台」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Colored Planks"
+  ja: "色つきの板材"
+  translate: true
+  context: "課題の本"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Color Torch"
+  ja: "色つきの松明"
+  translate: true
+  context: "課題の本（Use any Dye and a Stick to make a Color Torch）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Rainbow"
+  ja: "虹色"
+  translate: true
+  context: "colouredstuff の Rainbow Crafting Table＝虹色の作業台、sf5_things の Rainbow Laser Lens＝虹色のレーザーレンズ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Dye Block"
+  ja: "染料ブロック"
+  translate: true
+  context: "Block of <Color> Dye＝<色>の染料ブロック（sf5_things）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "RGB Dye"
+  ja: "RGB染料"
+  translate: true
+  context: "sf5_things"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Color Dyed Water"
+  ja: "染料の色水"
+  translate: true
+  context: "課題の本"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Biome"
+  ja: "バイオーム"
+  translate: true
+  context: "<Color> Biome＝<色>のバイオーム"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "The Absence"
+  ja: "虚無"
+  translate: true
+  context: "パックがバニラの forest を上書きした名前（biome.minecraft.forest）。案2:「無の地」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Red Apple"
+  ja: "赤いリンゴ"
+  translate: true
+  context: "パックがバニラの apple を上書きした名前。<Color> Apple＝<色>のリンゴ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Pearl Trader"
+  ja: "パール商人"
+  translate: true
+  context: "<Color> Pearl Trader＝<色>のパール商人（村人の職業 32キー）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Colorful Villagers"
+  ja: "色とりどりの村人"
+  translate: true
+  context: "課題の本"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Task Book"
+  ja: "課題の本"
+  translate: true
+  context: "Checklist のアイテム（item.checklist.task_book）。play-guide と同じ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Task Table"
+  ja: "課題の机"
+  translate: true
+  context: "Checklist のブロック（block.checklist.task_table）。案2:「課題台」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Discovery"
+  ja: "発見の時代"
+  translate: true
+  context: "課題の本の章。「Age of X」＝「Xの時代」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Stone Age"
+  ja: "石の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Chromatic Age"
+  ja: "色彩の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Automation"
+  ja: "自動化の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Power"
+  ja: "電力の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Life"
+  ja: "生命の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Normal Gateways"
+  ja: "ノーマルゲートウェイ"
+  translate: true
+  context: "章の名前。Normal Gateway＝ノーマルゲートウェイ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Titan Gateways"
+  ja: "タイタンゲートウェイ"
+  translate: true
+  context: "Titan Gateway＝タイタンゲートウェイ。「Titan <Mob> Gateway」＝「タイタン<モブ>ゲートウェイ」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Challenge Gateways"
+  ja: "チャレンジゲートウェイ"
+  translate: true
+  context: "「<Color> Challenge Gateway」＝「<色>のチャレンジゲートウェイ」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Farming"
+  ja: "農業の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Travel"
+  ja: "旅の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Miscellaneous"
+  ja: "その他の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Magic"
+  ja: "魔法の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of the Botanist"
+  ja: "植物学者の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Mastery"
+  ja: "極意"
+  translate: true
+  context: "Botania の上級の課題の見出し"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Legends"
+  ja: "伝説の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Hoarding"
+  ja: "収集の時代"
+  translate: true
+  context: "Hoarding＝ため込み。案2:「ため込みの時代」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Worlds"
+  ja: "世界の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Dragons"
+  ja: "ドラゴンの時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Simulation"
+  ja: "シミュレーションの時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Craziness"
+  ja: "狂気の時代"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Age of Excess"
+  ja: "過剰の時代"
+  translate: true
+  context: "副題「AKA Nobody Is Crazy Enough to Actually Do This」＝「またの名を、本当にやる人なんていない時代」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Gateway"
+  ja: "ゲートウェイ"
+  translate: true
+  context: "Gateways to Eternity。ATM10Sky と同じ。「<Mob> Gateway」＝「<モブ>のゲートウェイ」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Wave"
+  ja: "ウェーブ"
+  translate: true
+  context: "Gateway の波。Complete wave 50＝ウェーブ50を突破する"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Trophy"
+  ja: "トロフィー"
+  translate: true
+  context: "obtrophies（公式訳なし）。「<Color> Trophies!」＝「<色>のトロフィー！」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "<Mob> Loot"
+  ja: "<モブ>の戦利品"
+  translate: true
+  context: "skyfactory_5.<mob>.entity.loot（Gateway の報酬の表示）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Mob"
+  ja: "モブ"
+  translate: true
+  context: ""
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Passive / Hostile"
+  ja: "友好モブ／敵対モブ"
+  translate: true
+  context: "課題の本の冒頭（Passives from 8 to 15 / Hostiles）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Light Level"
+  ja: "明るさ"
+  translate: true
+  context: "課題の本の冒頭。F7 で確認（Light Overlay）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Vein Creeper"
+  ja: "ヴェインクリーパー"
+  translate: true
+  context: "veincreeper（公式訳なし）。<Color> Vein Creeper＝<色>のヴェインクリーパー"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Chu Chu"
+  ja: "チュチュ"
+  translate: true
+  context: "forcecraft のモブ（Blue Chu Chu＝青色のチュチュ）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "The Ghast Cow"
+  ja: "ガストウシ"
+  translate: true
+  context: "ghastcow（公式訳なし）。案2:「ガストカウ」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Loot Bag"
+  ja: "ルートバッグ"
+  translate: true
+  context: "lootbags（公式訳なし）。<Color> Loot Bag＝<色>のルートバッグ。案2:「戦利品袋」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Loot Bag Template"
+  ja: "ルートバッグの型"
+  translate: true
+  context: "sf5_things"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Crafting Stick"
+  ja: "クラフトスティック"
+  translate: true
+  context: "cyclic（公式訳なし）。課題の本の最初の課題。Advanced Crafting Stick＝上級クラフトスティック"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Crafting Station"
+  ja: "クラフティングステーション"
+  translate: true
+  context: "craftingstation（公式訳なし）。案2:「作業ステーション」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Barrel (Ex Nihilo)"
+  ja: "バレル"
+  translate: true
+  context: "Ex Nihilo の Barrel。ATM10Sky（Ex Deorum）と同じく、バニラの「樽」と区別して「バレル」。Oak Barrel＝オークのバレル"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Crucible"
+  ja: "るつぼ"
+  translate: true
+  context: "Ex Nihilo。Fired Crucible＝焼成したるつぼ、Unfired Crucible＝未焼成のるつぼ"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Wooden Hammer"
+  ja: "木のハンマー"
+  translate: true
+  context: "Ex Nihilo。Stone Hammer＝石のハンマー"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Silkworm"
+  ja: "カイコ"
+  translate: true
+  context: "Ex Nihilo の公式訳は「Silk Silk Silk」で明らかな誤り → ja-fix で直す"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Eccentric Tome"
+  ja: "エキセントリック・トーム"
+  translate: true
+  context: "eccentrictome（公式訳なし）。全 MOD の本をまとめる本。案2:「風変わりな大全」"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Stirling Generator"
+  ja: "スターリング発電機"
+  translate: true
+  context: "EnderIO（公式訳ファイルはあるが英語のまま）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Combustion Generator"
+  ja: "燃焼発電機"
+  translate: true
+  context: "cyclic"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Blender"
+  ja: "ブレンダー"
+  translate: true
+  context: "forbiddensmoothies"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Grain of Infinity"
+  ja: "無限の粒"
+  translate: true
+  context: "EnderIO"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Energetic Sheep"
+  ja: "エナジェティックな羊"
+  translate: true
+  context: "energeticsheep。Energetic Shears＝エナジェティックなハサミ、Energetic Wool＝エナジェティックな羊毛"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Modular Golem"
+  ja: "モジュラーゴーレム"
+  translate: true
+  context: "modulargolems。Modular Wolf＝モジュラーウルフ、Modular Humanoid＝モジュラーヒューマノイド"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Organic Matter Compressor"
+  ja: "有機物圧縮機"
+  translate: true
+  context: "thismatters"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Hammock"
+  ja: "ハンモック"
+  translate: true
+  context: "comforts（公式訳「<色>のハンモック」）"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Saber"
+  ja: "セイバー"
+  translate: true
+  context: "create_sabers。Black Brass Saber＝黒色の真鍮のセイバー"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Colossal Chest"
+  ja: "巨大チェスト"
+  translate: true
+  context: "colossalchests"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Lost Knowledge"
+  ja: "失われた知識"
+  translate: true
+  context: "rftoolsdim。Common Lost Knowledge＝ありふれた失われた知識"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Dimension Editor"
+  ja: "ディメンションエディター"
+  translate: true
+  context: "rftoolsdim"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Data Model"
+  ja: "データモデル"
+  translate: true
+  context: "hostilenetworks。%s Data Model＝%sのデータモデル"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Infinity Wand"
+  ja: "無限の杖"
+  translate: true
+  context: "constructionwand"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Simple Hats"
+  ja: "Simple Hats"
+  translate: true
+  context: "進捗のルート（skyfactory_5.simple_hats_root）。MOD 名なので英字。帽子＝ハット"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Hats"
+  ja: "帽子"
+  translate: true
+  context: "Collect all 238 Hats＝帽子を238個すべて集める"
+  source: "訳語案（公式訳なし）。2026-11-25 ユーザー確認済み（revised_ja の3語は反映済み）"
+  status: approved
+
+- en: "Bubble Blower"
+  ja: "シャボン吹き"
+  translate: true
+  context: "Supplementaries の公式訳「シャボン玉枠」は何の道具か分かりにくいため、phase3/supplementaries/ja-fix.json で上書き（2026-11-25 ユーザー決定）"
+  source: "ユーザー決定"
+  status: approved
+
+- en: "SkyFactory"
+  translate: false
+  context: "パック名。SkyFactory® 5 の ® も残す"
+  status: approved
+
+- en: "Darkosto"
+  translate: false
+  context: "開発者の名前"
+  status: approved
+
+- en: "RF"
+  translate: false
+  context: "電力の単位。RF/t も英字のまま"
+  status: approved
+
+- en: "Twitch"
+  translate: false
+  context: "サービス名"
+  status: approved
+
+- en: "Discord"
+  translate: false
+  context: "サービス名"
+  status: approved
+
+- en: "SCP 1689"
+  translate: false
+  context: "課題の本の最後の隠しページ。固有名"
+  status: approved

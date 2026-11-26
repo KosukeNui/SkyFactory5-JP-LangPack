@@ -1,0 +1,7 @@
+{
+ "item.earthmobsmod.mossy_sheep_spawn_egg": "苔むした羊のスポーンエッグ",
+ "item.earthmobsmod.fennec_fox_spawn_egg": "フェネックのスポーンエッグ",
+ "entity.earthmobsmod.mossy_sheep": "苔むした羊",
+ "entity.earthmobsmod.fennec_fox": "フェネック",
+ "death.attack.earthmobsmod.burning_attack": "%1$sは%2$sに燃やされた"
+}

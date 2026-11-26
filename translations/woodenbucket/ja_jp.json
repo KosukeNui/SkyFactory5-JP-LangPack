@@ -1,0 +1,5 @@
+{
+ "item.woodenbucket.wooden_bucket": "木のバケツ",
+ "item.woodenbucket.wooden_bucket.entity": "%s入りの木のバケツ",
+ "item.woodenbucket.wooden_bucket.filled": "%s入りの木のバケツ"
+}

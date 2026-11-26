@@ -1,0 +1,13 @@
+{
+ "create_mechanical_extruder.goggles.bonks": "%1$s bonks",
+ "create_mechanical_extruder.goggles.recipe_requirement.biome": "バイオームが違う",
+ "create_mechanical_extruder.goggles.recipe_requirement.ingredients": "材料が足りない",
+ "create_mechanical_extruder.goggles.recipe_requirement.max_height": "高すぎる",
+ "create_mechanical_extruder.goggles.recipe_requirement.min_height": "低すぎる",
+ "create_mechanical_extruder.goggles.recipe_requirement.min_speed": "速度が足りない",
+ "create_mechanical_extruder.goggles.recipe_requirement.output": "出力がいっぱいか、合わない",
+ "create_mechanical_extruder.ponder.extruder.text_5": "材料の組み合わせで複数の結果がありうるときは、フィルタースロットで指定できます",
+ "create_mechanical_extruder.ui.recipe_requirement.max_height": "最大のY: %s",
+ "create_mechanical_extruder.ui.recipe_requirement.min_height": "最小のY: %s",
+ "create_mechanical_extruder.ui.recipe_requirement.min_speed": "最低の速度: %s"
+}

@@ -1,0 +1,10 @@
+{
+ "block.createsifter.brass_sifter": "真鍮のふるい分け機",
+ "block.createsifter.crushed_end_stone": "砕いたエンドストーン",
+ "block.createsifter.dust": "ほこりブロック",
+ "create.createsifter.recipe.sifting.minimumspeed": "%1$s RPM",
+ "createsifter.recipe.sifting.brass_required": "真鍮のふるい分け機が必要",
+ "item.createsifter.advanced_brass_mesh": "上級の真鍮のメッシュ",
+ "item.createsifter.advanced_custom_mesh": "上級のカスタムメッシュ",
+ "itemGroup.createsifter:main": "Create: ふるい分け"
+}

@@ -1,0 +1,62 @@
+# 個別用語集: modulargolems（Modular Golems、公式訳なし）
+# 2026-11-26 作成。ユーザー離席中に作ったので status は pending（実機確認③のときに見てもらう）
+# 共通用語集の Modular Golem＝モジュラーゴーレム に合わせ、ゴーレムの種類はカタカナ
+# 素材のうち、パックに MOD が入っていないもの（alexscaves・cataclysm・twilightforest・l2complements・blazegear）は表示されないが、キーはあるので訳す
+
+- en: "Metal Golem"
+  ja: "メタルゴーレム"
+  context: "ゴーレムの種類。Dog Golem＝ドッグゴーレム、Humanoid Golem＝ヒューマノイドゴーレム"
+  status: approved
+- en: "Golem Holder"
+  ja: "ゴーレムホルダー"
+  context: "ゴーレムを入れて持ち歩くアイテム。Metal Golem Holder＝メタルゴーレムホルダー"
+  status: approved
+- en: "Golem Template"
+  ja: "ゴーレムのテンプレート"
+  context: "Metal Golem Template＝メタルゴーレムのテンプレート"
+  status: approved
+- en: "Body / Arm / Legs"
+  ja: "胴体 / 腕 / 脚"
+  context: "ゴーレムの部品。Metal Golem Body＝メタルゴーレムの胴体"
+  status: approved
+- en: "Upgrade"
+  ja: "アップグレード"
+  context: "Attack Upgrade V＝攻撃アップグレードV、Potion Upgrade: X＝ポーションアップグレード: X"
+  status: approved
+- en: "Modifier"
+  ja: "モディファイア"
+  context: "アップグレードが与える効果"
+  status: approved
+- en: "Command Wand / Retrieval Wand / Summon Wand / Rider Wand / Squad Wand"
+  ja: "指揮の杖 / 回収の杖 / 召喚の杖 / 騎乗の杖 / 部隊の杖"
+  context: "Omnipotent Wand＝万能の杖"
+  status: approved
+- en: "Config Card"
+  ja: "設定カード"
+  context: "Black Config Card＝黒色の設定カード（色はバニラ）"
+  status: approved
+- en: "Target Filter"
+  ja: "ターゲットフィルター"
+  status: approved
+- en: "Patrol Path"
+  ja: "巡回ルート"
+  context: "Patrol Path Recorder＝巡回ルートの記録機"
+  status: approved
+- en: "Hostility Upgrade"
+  ja: "敵意アップグレード"
+  context: "L2 Hostility 連携（パックにはない）"
+  status: approved
+- en: "Meta Upgrade"
+  ja: "メタアップグレード"
+  status: approved
+- en: "Golem Beacon"
+  ja: "ゴーレムビーコン"
+  status: approved
+- en: "Copper / Gold / Iron / Netherite / Sculk"
+  ja: "銅 / 金 / 鉄 / ネザライト / スカルク"
+  context: "ゴーレムの素材（バニラ）"
+  status: approved
+- en: "Manasteel / Elementium / Terrasteel / Andesite Alloy / Brass / Zinc"
+  ja: "マナスチール / エレメンチウム / テラスチール / 安山岩合金 / 真鍮 / 亜鉛"
+  context: "Botania・Create の公式訳"
+  status: approved

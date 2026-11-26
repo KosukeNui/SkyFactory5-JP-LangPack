@@ -1,0 +1,23 @@
+{
+ "block.doapi.standard": "コンプリート記念バナー",
+ "block.doapi.wall_standard": "コンプリート記念壁掛けバナー",
+ "sound.doapi.cabinet_close": "キャビネットを閉じる音",
+ "sound.doapi.cabinet_open": "キャビネットを開ける音",
+ "sound.doapi.drawer_close": "引き出しを閉じる音",
+ "sound.doapi.drawer_open": "引き出しを開ける音",
+ "sound.doapi.cake_cut": "ケーキを切る音",
+ "sound.doapi.typewriter": "タイプライターの音",
+ "sound.doapi.dinner_bell": "ディナーベルの音",
+ "sound.doapi.brewstation_ambient": "醸造ステーションのうなり音",
+ "sound.doapi.brewstation_oven": "オーブンのパチパチ音",
+ "sound.doapi.brewstation_timer": "タイマーの音",
+ "sound.doapi.brewstation_kettle": "泡がはじける音",
+ "sound.doapi.brewstation_whistle": "ホイッスルの音",
+ "sound.doapi.breath": "呼吸音",
+ "sound.doapi.beer_elemental_death": "ブーズの断末魔",
+ "sound.doapi.beer_elemental_ambient": "ブーズの環境音",
+ "sound.doapi.beer_elemental_hurt": "ブーズのダメージ音",
+ "sound.doapi.beer_elemental_attack": "ブーズの攻撃音",
+ "sound.doapi.timer_ticking": "タイマーの音",
+ "pack.source.builtinMod": "内蔵: %s"
+}

@@ -1,0 +1,5 @@
+{
+ "command.flib.help.info": "これはコアMOD「FutureLibrary」のコマンドです。このMODには、MODを支える多くのJavaの機能と、モッドパックなどの制作を支えるサブコマンドがあります",
+ "command.flib.help.perms": "ほかのサブコマンドを使うにはOP権限が必要です",
+ "command.flib.help.config": "設定の場所: "
+}

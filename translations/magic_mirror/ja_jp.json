@@ -1,0 +1,6 @@
+{
+ "block.magic_mirror.magic_mirror_core": "魔法の鏡",
+ "block.magic_mirror.magic_mirror_inactive": "魔法の鏡（無効）",
+ "block.magic_mirror.magic_mirror_part": "魔法の鏡",
+ "commands.magic_mirror.debug.reflections": "映し出しの総数: %d\n有効な映し出し: %d"
+}

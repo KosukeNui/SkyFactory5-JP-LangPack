@@ -1,0 +1,11 @@
+{
+ "config.client.renderAlertIcon": "falseにすると警告アイコンを表示しない",
+ "config.client.renderRange": "範囲内のモブにだけ警告アイコンを表示する",
+ "config.client.xOffset": "警告アイコンの横の位置を調整する",
+ "config.client.yOffset": "警告アイコンの縦の位置を調整する",
+ "config.client.alertIconSize": "警告アイコンの大きさを調整する",
+ "config.client.scaleWithMobSize": "モブの大きさに合わせて警告アイコンの大きさを変える",
+ "config.client.clientMobBlacklist": "クライアントが警告アイコンを表示しないモブ",
+ "config.client.clientAggroIconStyle": "敵意のアイコンに使うテクスチャー",
+ "config.server.clientMobBlacklist": "サーバーが狙いを定めたかどうかを調べないモブ"
+}

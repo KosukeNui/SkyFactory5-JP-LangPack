@@ -1,0 +1,20 @@
+{
+ "key.lightoverlay.category": "Light Overlay",
+ "key.lightoverlay.enable_overlay": "明るさの表示を切り替え",
+ "description.lightoverlay.caching": "範囲が16より大きいときや、性能の低いパソコンでは、キャッシュをおすすめします。",
+ "config.lightoverlay.general": "全般",
+ "config.lightoverlay.reach": "範囲:",
+ "config.lightoverlay.caching": "キャッシュ:",
+ "config.lightoverlay.crossLevel": "明るさ:",
+ "config.lightoverlay.secondaryLevel": "2つ目の明るさ:",
+ "config.lightoverlay.showNumber": "代わりに数字を表示:",
+ "config.lightoverlay.smoothLines": "滑らかな線:",
+ "config.lightoverlay.underwater": "水中にも表示:",
+ "config.lightoverlay.lineWidth": "線の太さ:",
+ "config.lightoverlay.yellowColor": "黄色の色:",
+ "config.lightoverlay.secondaryColor": "2つ目の色:",
+ "config.lightoverlay.redColor": "赤色の色:",
+ "config.lightoverlay.invalidColor": "無効な色",
+ "config.lightoverlay.mushroom": "キノコのバイオームに表示:",
+ "config.lightoverlay.useListWhileCaching": "キャッシュ中にglListを使う:"
+}

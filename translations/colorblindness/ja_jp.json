@@ -1,0 +1,10 @@
+{
+ "effect.colorblindness.achromatomaly": "色弱（全色）",
+ "effect.colorblindness.achromatopsia": "全色盲",
+ "effect.colorblindness.deuteranomaly": "2型色覚（緑）の色弱",
+ "effect.colorblindness.deuteranopia": "2型色覚（緑）",
+ "effect.colorblindness.protanomaly": "1型色覚（赤）の色弱",
+ "effect.colorblindness.protanopia": "1型色覚（赤）",
+ "effect.colorblindness.tritanomaly": "3型色覚（青）の色弱",
+ "effect.colorblindness.tritanopia": "3型色覚（青）"
+}

@@ -1,0 +1,19 @@
+{
+ "block.colored_torches.black_torch": "黒色の松明",
+ "block.colored_torches.blue_torch": "青色の松明",
+ "block.colored_torches.brown_torch": "茶色の松明",
+ "block.colored_torches.cyan_torch": "青緑色の松明",
+ "block.colored_torches.gray_torch": "灰色の松明",
+ "block.colored_torches.green_torch": "緑色の松明",
+ "block.colored_torches.light_blue_torch": "空色の松明",
+ "block.colored_torches.light_gray_torch": "薄灰色の松明",
+ "block.colored_torches.lime_torch": "黄緑色の松明",
+ "block.colored_torches.magenta_torch": "赤紫色の松明",
+ "block.colored_torches.orange_torch": "橙色の松明",
+ "block.colored_torches.pink_torch": "桃色の松明",
+ "block.colored_torches.purple_torch": "紫色の松明",
+ "block.colored_torches.red_torch": "赤色の松明",
+ "block.colored_torches.white_torch": "白色の松明",
+ "block.colored_torches.yellow_torch": "黄色の松明",
+ "itemGroup.colored_torches": "色付きの松明"
+}

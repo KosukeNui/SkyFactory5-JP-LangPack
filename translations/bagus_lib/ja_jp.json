@@ -1,0 +1,6 @@
+{
+ "command.bagus_lib.remove_all_dialog": "すべての会話を消しました",
+ "command.bagus_lib.item_dialog": "アイテムの会話を追加しました",
+ "command.bagus_lib.dialog": "会話を追加しました",
+ "command.bagus_lib.image_dialog": "画像の会話を追加しました"
+}

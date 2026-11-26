@@ -1,0 +1,12 @@
+{
+ "entity.player_mobs.player_mob": "プレイヤーモブ",
+ "item.player_mobs.player_mob_spawn_egg": "プレイヤーモブのスポーンエッグ",
+ "player_mobs.commands.reload.done": "[PlayerMobs] 外部リンクを読み込み直しました（名前%d個）",
+ "player_mobs.commands.reload.start": "[PlayerMobs] 外部リンクを読み込み直しています……",
+ "player_mobs.commands.spawn.failed": "[PlayerMobs] エンティティをスポーンできません",
+ "player_mobs.commands.spawn.invalid_position": "[PlayerMobs] スポーンの位置が無効です",
+ "player_mobs.commands.spawn.success": "[PlayerMobs] %sをスポーンしました",
+ "player_mobs.commands.spawn.uuid": "[PlayerMobs] UUIDが重なっているため、エンティティをスポーンできません",
+ "player_mobs.subtitles.entity.player_mob.death": "プレイヤーモブが死ぬ",
+ "player_mobs.subtitles.entity.player_mob.hurt": "プレイヤーモブがダメージを受ける"
+}

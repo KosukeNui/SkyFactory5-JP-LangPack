@@ -1,0 +1,4 @@
+{
+ "globalpacks.source.global": "[グローバル] %s",
+ "globalpacks.source.global_opt": "[グローバル（任意）] %s"
+}

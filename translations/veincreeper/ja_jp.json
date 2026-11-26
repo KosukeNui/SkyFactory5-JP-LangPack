@@ -1,0 +1,6 @@
+{
+ "itemGroup.veincreeper": "Vein-Creeper Mod",
+ "block.veincreeper.trap": "注入のモブトラップ",
+ "block.veincreeper.trap.tooltip": "アイテムを入れると、トラップのレシピでモブを変化させます",
+ "veincreeper.explosion.jei": "ヴェインクリーパーの爆発"
+}

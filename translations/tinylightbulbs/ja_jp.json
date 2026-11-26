@@ -1,0 +1,11 @@
+{
+ "itemGroup.tinylightbulbs": "Tiny Lightbulbs",
+ "block.tinylightbulbs.panel": "ライトパネル",
+ "block.tinylightbulbs.panel.tooltip": "オフハンドに染料を持つか、しゃがみながら染料を使う",
+ "block.tinylightbulbs.bulb": "電球",
+ "block.tinylightbulbs.bulb.tooltip": "オフハンドに染料を持つか、しゃがみながら染料を使う",
+ "block.tinylightbulbs.led": "LED電球",
+ "block.tinylightbulbs.led.tooltip": "オフハンドに染料を持つか、しゃがみながら染料を使う",
+ "block.tinylightbulbs.bulb_block": "電球ブロック",
+ "block.tinylightbulbs.bulb_block.tooltip": "オフハンドに染料を持つか、しゃがみながら染料を使う"
+}

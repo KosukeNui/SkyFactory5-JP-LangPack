@@ -1,0 +1,7 @@
+{
+ "config.defaultoptions.title": "Default Options",
+ "config.defaultoptions.defaultDifficulty": "標準の難易度",
+ "config.defaultoptions.defaultDifficulty.tooltip": "新しく作るワールドで選ばれる、標準の難易度。",
+ "config.defaultoptions.lockDifficulty": "難易度を固定",
+ "config.defaultoptions.lockDifficulty.tooltip": "新しいワールドの難易度を標準のものに固定する場合はtrueにする。外部のツールなしではプレイヤーは解除できない！たぶん良くない考え。おすすめしない。なんでこんな設定を足したんだろう？"
+}

@@ -1,0 +1,9 @@
+{
+ "itemGroup.appliedcooking": "Applied Cooking",
+ "block.appliedcooking.kitchen_station": "MEキッチンステーション",
+ "tooltip.appliedcooking:kitchen_station.description": "Applied Energistics 2のネットワークにつながるステーションのノード",
+ "config.jade.plugin_appliedcooking.kitchen_station": "MEキッチンステーション",
+ "jade.appliedcooking:kitchen_station": "%2$sの%1$sにつながっています",
+ "jade.appliedcooking:online": "装置はオンライン",
+ "jade.appliedcooking:offline": "装置はオフライン"
+}

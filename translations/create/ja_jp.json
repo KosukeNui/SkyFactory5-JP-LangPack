@@ -1,0 +1,14 @@
+{
+ "create.command.killTPSCommand": "killtps",
+ "create.command.killTPSCommand.argument.tickTime": "tickTime",
+ "create.display_source.scoreboard.objective": "目的のID",
+ "create.display_source.scoreboard.objective_not_found": "'%1$s'が見つかりません",
+ "create.generic.unit.rpm": "RPM",
+ "create.ponder.shared.rpm16": "16 RPM",
+ "create.ponder.shared.rpm32": "32 RPM",
+ "create.ponder.shared.rpm8": "8 RPM",
+ "create.tooltip.keyCtrl": "Ctrl",
+ "create.tooltip.keyShift": "Shift",
+ "fluid.create.chocolate": "チョコレート",
+ "fluid.create.honey": "ハチミツ"
+}

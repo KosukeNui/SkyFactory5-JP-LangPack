@@ -1,0 +1,9 @@
+{
+ "block.thismatters.organic_matter_compressor": "有機物圧縮機",
+ "itemGroup.thismatters": "This Matters",
+ "thismatters.container.organic_matter_compressor": "有機物圧縮機",
+ "thismatters.gui.jei.category.organic_matter_compressing": "有機物圧縮機",
+ "thismatters.gui.jei.compressing.matter": "<物質>",
+ "thismatters.gui.jei.compressing.matter_amount": "物質を%s生み出す",
+ "thismatters.organic_matter_compressor.not_low_enough": "圧力が足りません。もっと深い所に置いてみてください"
+}

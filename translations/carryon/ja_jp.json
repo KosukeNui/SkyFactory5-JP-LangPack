@@ -1,0 +1,14 @@
+{
+ "carryon.category.settings": "設定",
+ "carryon.category.blacklist": "ブラックリスト",
+ "carryon.category.modeloverrides": "モデルオーバーライド（上級者向け）",
+ "carryon.category.custompickupconditions": "カスタム持ち上げ条件（上級者向け）",
+ "carryon.category.whitelist": "ホワイトリスト",
+ "carryon.general.modeloverrides.modeloverrides": "モデルオーバーライド",
+ "carryon.general.blacklist.forbiddenentities": "プレイヤーが持ち上げられないエンティティ",
+ "carryon.general.blacklist.forbiddentiles": "プレイヤーが持ち上げられないブロック",
+ "carryon.category.custompickupconditions.custompickupconditionsblocks": "カスタムブロック持ち上げ条件",
+ "carryon.category.custompickupconditions.custompickupconditionsentities": "カスタムエンティティ持ち上げ条件",
+ "key.carry.desc": "持ち上げる",
+ "key.carry.category": "Carry On"
+}

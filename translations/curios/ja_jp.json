@@ -1,0 +1,18 @@
+{
+ "curios.cosmetic": "コスメティック",
+ "commands.curios.drop.success": "%2$sのスロット%1$sのアイテムをドロップしました",
+ "commands.curios.dropAll.success": "%sの全スロットのアイテムをドロップしました",
+ "commands.curios.replace.success": "%2$sのスロット%1$sを%3$sに置き換えました",
+ "argument.entity.options.curios.description": "エンティティのキュリオスインベントリ",
+ "curios.identifier.bracelet": "ブレスレット",
+ "curios.modifiers.bracelet": "ブレスレットとして装備中:",
+ "curios.modifiers.slots.plus.0": "+%s %sスロット",
+ "curios.modifiers.slots.plus.1": "+%s%% %sスロット",
+ "curios.modifiers.slots.plus.2": "+%s%% %sスロット",
+ "curios.modifiers.slots.take.0": "-%s %sスロット",
+ "curios.modifiers.slots.take.1": "-%s%% %sスロット",
+ "curios.modifiers.slots.take.2": "-%s%% %sスロット",
+ "gui.curios.toggle": "表示切り替え",
+ "gui.curios.toggle.cosmetics": "見た目用の装備を切り替え",
+ "gui.curios.page": "ページ %d / %d"
+}

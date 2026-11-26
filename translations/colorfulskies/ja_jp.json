@@ -1,0 +1,15 @@
+{
+ "colorfulskies.commands.color.moon.success": "月の色を%sにしました",
+ "colorfulskies.commands.color.moon.reset": "月の色を元に戻しました",
+ "colorfulskies.commands.color.cloud.success": "雲の色を%sにしました",
+ "colorfulskies.commands.color.cloud.reset": "雲の色を元に戻しました",
+ "colorfulskies.commands.color.sun.success": "太陽の色を%sにしました",
+ "colorfulskies.commands.color.sun.reset": "太陽の色を元に戻しました",
+ "colorfulskies.commands.color.sunrise.success": "朝焼けの色を%sにしました",
+ "colorfulskies.commands.color.sunrise.reset": "朝焼けの色を元に戻しました",
+ "colorfulskies.commands.color.invalid_hex": "16進数の値が無効です",
+ "colorfulskies.commands.sunrise.success": "朝焼けの表示を無効にしました",
+ "colorfulskies.commands.sunrise.success1": "朝焼けの表示を有効にしました",
+ "colorfulskies.commands.color.sky.success": "空の色を%sにしました",
+ "colorfulskies.commands.color.sky.reset": "空の色を元に戻しました"
+}

@@ -1,0 +1,21 @@
+{
+ "item.littlelogistics.barrel_barge": "樽付き艀",
+ "item.littlelogistics.vacuum_barge": "アイテム回収艀",
+ "item.littlelogistics.fluid_car": "液体タンク付き貨車",
+ "item.littlelogistics.barrel_car": "樽付き貨車",
+ "entity.littlelogistics.barrel_barge": "樽付き艀",
+ "entity.littlelogistics.vacuum_barge": "アイテム回収艀",
+ "entity.littlelogistics.fluid_car": "液体タンク付き貨車",
+ "entity.littlelogistics.barrel_car": "樽付き貨車",
+ "screen.littlelogistics.locomotive.register": "登録",
+ "screen.littlelogistics.locomotive.registration": "登録",
+ "screen.littlelogistics.locomotive.register_info": "登録した乗り物は、チャンクローダーなしで走れます",
+ "screen.littlelogistics.locomotive.frozen": "サーバーの設定により、持ち主がオフラインなので、この乗り物は止まっています",
+ "global.littlelogistics.locomotive.register_success": "登録できる乗り物の最大数に達しました: %s",
+ "global.littlelogistics.locomotive.register_fail": "乗り物を登録しました。登録した乗り物: %s/%s",
+ "global.littlelogistics.no_connected_inventory_barge": "この艀には、後ろにつながったインベントリが必要ですが、ありません。チェスト付き艀など、インベントリのある艀をこの艀の後ろに連結してください。",
+ "global.littlelogistics.connected_inventory": "この艀には、つながったインベントリが%s個あります",
+ "item.littlelogistics.conductors_wrench.description": "バニラのレールを回したり、Little Logisticsのブロックを設定したりできます。",
+ "Little Logistics Guide": "Little Logisticsガイド",
+ "A short tutorial on Little Logistics! Visit the $(l:https://littlelogistics.murad.dev)online guide$() for video instructions.": "Little Logisticsの短い手引きです！ 動画での説明は$(l:https://littlelogistics.murad.dev)オンラインガイド$()を見てください。"
+}

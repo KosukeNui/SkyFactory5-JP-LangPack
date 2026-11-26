@@ -1,0 +1,9 @@
+{
+ "dimpaintings.cooldown": "テレポートのクールダウン中です",
+ "dimpaintings.same_dimension": "同じディメンションへはテレポートできません",
+ "entity.dimpaintings.dimensional_painting": "ディメンションの絵画",
+ "item.dimpaintings.end_painting": "エンドの絵画",
+ "item.dimpaintings.nether_painting": "ネザーの絵画",
+ "item.dimpaintings.overworld_painting": "オーバーワールドの絵画",
+ "itemGroup.dimpaintings": "ディメンションの絵画"
+}

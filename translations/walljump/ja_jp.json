@@ -1,0 +1,16 @@
+{
+ "key.categories.walljump": "壁ジャンプ",
+ "key.walljump.walljump": "壁ジャンプ／壁につかまる",
+ "enchantment.walljump.wall_jump": "壁ジャンプ",
+ "enchantment.walljump.double_jump": "二段ジャンプ",
+ "enchantment.walljump.speed_boost": "スピードブースト",
+ "enchantment.walljump.wall_jump.desc": "壁から壁へジャンプする",
+ "enchantment.walljump.double_jump.desc": "空中でジャンプして二段ジャンプする",
+ "enchantment.walljump.speed_boost.desc": "走っているあいだ速さが上がる",
+ "walljump.config.title": "壁ジャンプ",
+ "walljump.config.category.general": "全般",
+ "walljump.config.category.enchantments": "エンチャント",
+ "walljump.config.enum.BlockListMode.DISABLED": "無効",
+ "walljump.config.enum.BlockListMode.BLACKLIST": "ブラックリスト",
+ "walljump.config.enum.BlockListMode.WHITELIST": "ホワイトリスト"
+}

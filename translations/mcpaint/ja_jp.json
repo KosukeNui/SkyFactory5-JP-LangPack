@@ -1,0 +1,23 @@
+{
+ "item.mcpaint.brush": "絵筆",
+ "item.mcpaint.stamp": "スタンプ",
+ "block.mcpaint.canvas": "絵を描いたブロック",
+ "mcpaint.tooltip.stamp.paint": "空中でスニーククリックすると消去",
+ "mcpaint.tooltip.stamp.nopaint": "絵のあるブロックでスニーククリックするとコピー",
+ "mcpaint.drawsetup": "画像の解像度を決める",
+ "mcpaint.drawgui": "画像を描く",
+ "mcpaint.gui.pencil": "鉛筆",
+ "mcpaint.gui.fill": "塗りつぶし",
+ "mcpaint.gui.eraser": "消しゴム",
+ "mcpaint.gui.pick_color": "スポイト",
+ "mcpaint.gui.undo": "元に戻す",
+ "mcpaint.gui.redo": "やり直す",
+ "mcpaint.gui.red": "赤: ",
+ "mcpaint.gui.green": "緑: ",
+ "mcpaint.gui.blue": "青: ",
+ "mcpaint.gui.alpha": "不透明度: ",
+ "mcpaint.gui.rright": "右に回す",
+ "mcpaint.gui.rleft": "左に回す",
+ "mcpaint.gui.export": "書き出す",
+ "mcpaint.gui.saved": "絵を%sとして保存しました"
+}

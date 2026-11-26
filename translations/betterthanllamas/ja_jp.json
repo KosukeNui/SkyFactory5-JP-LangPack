@@ -1,0 +1,23 @@
+{
+ "config.betterthanllamas.cat.general.name": "全般の設定",
+ "config.betterthanllamas.cat.general.desc": "ほかの分類に当てはまらない全般の設定。",
+ "config.betterthanllamas.cat.outfit.name": "衣装の設定",
+ "config.betterthanllamas.cat.outfit.desc": "衣装を着たラマについての設定。",
+ "config.betterthanllamas.prop.applyOn.name": "MODを適用する対象",
+ "config.betterthanllamas.prop.applyOn.desc": "どの種類のラマにMODを適用するか",
+ "config.betterthanllamas.prop.fancyChance.name": "おしゃれなラマの確率",
+ "config.betterthanllamas.prop.fancyChance.desc": "ラマが衣装の一部を身につける確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.hatChance.name": "帽子の確率",
+ "config.betterthanllamas.prop.hatChance.desc": "ラマが衣装で帽子をかぶる確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.monocleChance.name": "片眼鏡の確率",
+ "config.betterthanllamas.prop.monocleChance.desc": "ラマが衣装で片眼鏡をかける確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.pipeChance.name": "パイプの確率",
+ "config.betterthanllamas.prop.pipeChance.desc": "ラマが衣装でパイプをくわえる確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.bowtieChance.name": "蝶ネクタイの確率",
+ "config.betterthanllamas.prop.bowtieChance.desc": "ラマが衣装で蝶ネクタイを着ける確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.fezChance.name": "フェズ帽の確率",
+ "config.betterthanllamas.prop.fezChance.desc": "ラマが衣装でフェズ帽をかぶる確率（パーセント、0〜100）",
+ "config.betterthanllamas.prop.moustacheChance.name": "口ひげの確率",
+ "config.betterthanllamas.prop.moustacheChance.desc": "ラマが衣装で口ひげを付ける確率（パーセント、0〜100）",
+ "splash.llamaDay": "ラマの日おめでとう！"
+}

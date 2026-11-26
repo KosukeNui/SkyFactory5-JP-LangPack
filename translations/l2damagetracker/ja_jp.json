@@ -1,0 +1,11 @@
+{
+ "attribute.l2damagetracker.bow_strength": "飛び道具の強さ",
+ "attribute.l2damagetracker.crit_damage": "武器のクリティカルダメージ",
+ "attribute.l2damagetracker.crit_rate": "武器のクリティカル率",
+ "attribute.l2damagetracker.damage_absorption": "ダメージ吸収",
+ "attribute.l2damagetracker.damage_reduction": "軽減後のダメージ",
+ "attribute.l2damagetracker.explosion_damage": "爆発ダメージ",
+ "attribute.l2damagetracker.fire_damage": "火炎ダメージ",
+ "attribute.l2damagetracker.magic_damage": "魔法ダメージ",
+ "l2damagetracker.tooltip.tool.immune": "無効: "
+}

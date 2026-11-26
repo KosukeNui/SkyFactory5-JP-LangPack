@@ -1,0 +1,6 @@
+{
+ "text.resourcefulconfig.extractinator.option.silent": "音を出さない",
+ "text.resourcefulconfig.extractinator.option.silent.tooltip": "抽出機の音を出さないようにするか",
+ "text.resourcefulconfig.extractinator.option.worldgen": "ワールド生成",
+ "text.resourcefulconfig.extractinator.option.worldgen.tooltip": "[Fabricのみ] シルトとスラッシュの鉱石を生成する"
+}

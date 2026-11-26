@@ -1,0 +1,19 @@
+{
+ "item_group.phosphophyllite": "Phosphophyllite",
+ "multiblock.error.phosphophyllite.invalid_block.frame": "%2$sの枠に無効なブロック（%1$s）があります",
+ "multiblock.error.phosphophyllite.invalid_block.exterior": "%2$sの外側に無効なブロック（%1$s）があります",
+ "multiblock.error.phosphophyllite.invalid_block.interior": "%2$sの内側に無効なブロック（%1$s）があります",
+ "multiblock.error.phosphophyllite.invalid_block.corner": "%2$sの角に無効なブロック（%1$s）があります",
+ "multiblock.error.phosphophyllite.invalid_block.generic": "%2$sに無効なブロック（%1$s）があります",
+ "multiblock.error.phosphophyllite.unknown": "マルチブロックで不明なエラーが起きました。MODの作者に報告してください",
+ "multiblock.error.phosphophyllite.null_controller": "マルチブロックの仕組みで不明な内部エラーが起きました。Phosphophylliteに報告してください",
+ "multiblock.error.phosphophyllite.dimensions": "大きさが許されていません \n実際: %d, %d, %d, \n最小: %d, %d, %d, \n最大: %d, %d, %d,",
+ "block.phosphophyllite.item_black_hole": "アイテムのブラックホール",
+ "block.phosphophyllite.item_white_hole": "アイテムのホワイトホール",
+ "block.phosphophyllite.fluid_black_hole": "液体のブラックホール",
+ "block.phosphophyllite.fluid_white_hole": "液体のホワイトホール",
+ "block.phosphophyllite.power_black_hole": "電力のブラックホール",
+ "block.phosphophyllite.power_white_hole": "電力のホワイトホール",
+ "block.phosphophyllite.phosphophyllite_ore": "燐葉石の鉱石",
+ "item.phosphophyllite.debug_tool": "デバッグツール"
+}
