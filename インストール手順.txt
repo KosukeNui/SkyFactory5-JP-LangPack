@@ -1,13 +1,18 @@
-SkyFactory 5 日本語化パック v1.0.0 導入手順（パック v5.0.8 対応）
+SkyFactory 5 日本語化パック v1.0.1 導入手順（パック v5.0.8 対応）
 ==========================================
 
 このパックは次の3つでできています。
-  - SkyFactory5-JP-1.0.0.zip            … 本体のリソースパック（MOD とパック独自の文の翻訳）
-  - SkyFactory5-JP-guidebooks-1.0.0.zip … ガイドブックのリソースパック
-  - SkyFactory5-JP-converter-1.0.0.html … 変換ツール
+  - SkyFactory5-JP-1.0.1.zip            … 本体のリソースパック（MOD とパック独自の文の翻訳）
+  - SkyFactory5-JP-guidebooks-1.0.1.zip … ガイドブックのリソースパック
+  - SkyFactory5-JP-converter-1.0.1.html … 変換ツール
 
 作業の前に、念のためインスタンスの scripts・config・global_packs フォルダを
 バックアップしてください。
+
+※ v1.0.0 から更新するときは、インスタンスの config/checklist/tasks.txt を
+   元の英語のファイルに戻してから、(1) の変換をやり直してください。
+   変換ツールは一度変換したファイルを飛ばすため、v1.0.0 で変換したままだと
+   修正が入りません。scripts と global_packs は v1.0.0 で変換したままで大丈夫です。
 
 
 ------------------------------------------
@@ -16,7 +21,7 @@ SkyFactory 5 日本語化パック v1.0.0 導入手順（パック v5.0.8 対応
   課題の本（Checklist）・進捗の題名と説明・CraftTweaker のスクリプトが出す
   ツールチップとチャットのメッセージを日本語にするための作業です。
 
-  (a) SkyFactory5-JP-converter-1.0.0.html をブラウザで開きます。
+  (a) SkyFactory5-JP-converter-1.0.1.html をブラウザで開きます。
   (b) 「フォルダを選ぶ」で、インスタンスのフォルダ（scripts・config・
       global_packs が入っているフォルダ）を選びます。ブラウザに「アップロード」と
       出ることがありますが、ファイルはどこにも送信されません。
